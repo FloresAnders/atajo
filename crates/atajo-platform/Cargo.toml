@@ -1,0 +1,12 @@
+[package]
+name = "atajo-platform"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+atajo-core = { workspace = true }
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+rhai = "1.27.0"
+serde = { workspace = true }
+thiserror = { workspace = true }

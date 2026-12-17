@@ -1,0 +1,14 @@
+node_modules/
+dist/
+target/
+src-tauri/gen/
+.cloud-attachments/
+.env
+.env.*
+*.log
+*.pdb
+*.exe
+*.msi
+*.pem
+*.key
+.DS_Store
